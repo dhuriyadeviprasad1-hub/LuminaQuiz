@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "841801079555",
+    "project_id": "luminaquiz",
+    "storage_bucket": "luminaquiz.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841801079555:android:b06c5cfbe2374140342736",
+        "android_client_info": {
+          "package_name": "com.allenhouse.luminaquiz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCddUDdKpK4fwDbvMF_d6hOIyKNIBiv_Cs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

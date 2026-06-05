@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">LuminaQuiz</string>
+    <string name="welcome_message">Lumina Quiz</string>
+    <string name="hint_full_name">Full Name</string>
+    <string name="btn_start_quiz">START QUIZ</string>
+    <string name="btn_view_high_scores">View High Scores And History</string>
+    <string name="btn_exit_app">Exit App</string>
+    <string name="label_enter_name">Enter Your Name</string>
+    <string name="label_challenge">Ready for a challenge?</string>
+    <string name="title_select_category">Select Category</string>
+    <string name="cat_gk">General Knowledge</string>
+    <string name="cat_science">Science</string>
+    <string name="cat_sports">Sports</string>
+    <string name="cat_tech">Technology</string>
+    <string name="subtitle_select_category">Choose a topic to test your knowledge</string>
+    <string name="btn_back_home">Back to Home</string>
+    <string name="title_quiz_completed">Quiz Completed!</string>
+    <string name="result_score">Your Score: %1$d / %2$d</string>
+    <string name="result_correct">Correct Answers: %1$d</string>
+    <string name="result_wrong">Wrong Answers: %1$d</string>
+    <string name="result_percentage">Percentage: %1$d%%</string>
+    <string name="btn_retry">Retry Quiz</string>
+    <string name="about_app_text"><![CDATA[
+<font color="#FFFFFF"><big><b>About LuminaQuiz</b></big></font><br/><br/>
+
+LuminaQuiz is an educational quiz application developed as the final project for the
+<font color="#FFD166"><b>International Summer Training 2026 Program</b></font>
+in Android Development.<br/><br/>
+
+This training program was conducted by
+<font color="#4FC3F7"><b>AllenHouse Business School</b></font>
+and provided students with the opportunity to gain practical experience in Android application development using
+<font color="#81C784"><b>Kotlin</b></font>.<br/><br/>
+
+As part of the program, students were encouraged to apply their learning by building real-world projects, and
+<font color="#FFD166"><b>LuminaQuiz</b></font>
+was created as my final assigned project.<br/><br/>
+
+The primary goal of
+<font color="#FFD166"><b>LuminaQuiz</b></font>
+is to provide an engaging and interactive platform where users can test and improve their knowledge through quizzes from various categories, including
+<font color="#90CAF9"><b>General Knowledge</b></font>,
+<font color="#81C784"><b>Science</b></font>,
+<font color="#FF8A65"><b>Sports</b></font>,
+and
+<font color="#BA68C8"><b>Technology</b></font>.<br/><br/>
+
+Through the development of this project, I gained valuable hands-on experience in Android development concepts such as
+<font color="#4FC3F7"><b>user interface design</b></font>,
+<font color="#4FC3F7"><b>activity navigation</b></font>,
+<font color="#4FC3F7"><b>event handling</b></font>,
+<font color="#4FC3F7"><b>application structure</b></font>,
+and
+<font color="#81C784"><b>Kotlin programming</b></font>.<br/><br/>
+
+I would like to express my sincere gratitude to
+<font color="#4FC3F7"><b>AllenHouse Business School</b></font>
+for organizing the
+<font color="#FFD166"><b>International Summer Training 2026 Program</b></font>
+and providing students with the opportunity to learn industry-relevant skills.<br/><br/>
+
+I am especially thankful to
+<font color="#FFCC80"><b>Mr. Anshu Batham</b></font>
+for his guidance, support, and mentorship throughout the Android Development training.<br/><br/>
+
+Thank you for taking the time to explore
+<font color="#FFD166"><b>LuminaQuiz</b></font>.
+I hope you enjoy using the application as much as I enjoyed building it.<br/><br/>
+
+<font color="#FFFFFF"><b>Developed by:</b></font><br/>
+<font color="#FFD166"><b>Devi Dhuriya</b></font><br/>
+<font color="#BDBDBD">BCA Student</font>
+]]></string>
+
+</resources>

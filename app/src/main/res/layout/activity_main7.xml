@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/mainbackground3"
+    android:fillViewport="true"
+    tools:context=".MainActivity7">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Logo -->
+        <ImageView
+            android:id="@+id/ivLogo"
+            android:layout_width="220dp"
+            android:layout_height="140dp"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="12dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/lumina_quizzz_app_text_logo" />
+
+        <!-- Version -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Version 1.0"
+            android:textSize="14sp"
+            android:textColor="#B0B0B0"
+            android:layout_marginBottom="0dp" />
+
+        <!-- About Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp"
+            android:background="#66000000">
+
+            <TextView
+                android:id="@+id/tvAbout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#EAEAEA"
+                android:textSize="17sp"
+                android:text="@string/about_app_text"
+                android:lineSpacingExtra="8dp"
+                android:letterSpacing="0.02"
+                android:textAlignment="viewStart"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGiveFeedback"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="24dp"
+                android:backgroundTint="#FFD166"
+                android:fontFamily="sans-serif-medium"
+                android:text="Give Feedback"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                app:cornerRadius="16dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/back_to_home"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Back To Home"
+                android:drawableLeft="@drawable/arrow_sm_left_svgrepo_com"
+                android:textSize="18sp"
+                android:layout_gravity="center_horizontal"
+                android:textColor="#CCFFFFFF"
+                android:backgroundTint="#343a42"/>
+
+        </LinearLayout>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contact Me !"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:paddingBottom="4dp"
+            android:textSize="20sp"/>
+
+        <TextView
+            android:id="@+id/tvLinkedIn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="LinkedIn Profile"
+            android:textColor="#4DA3FF"
+            android:textStyle="bold"
+            android:paddingBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/tvGithub"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="GitHub Profile"
+            android:textColor="#4DA3FF"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
