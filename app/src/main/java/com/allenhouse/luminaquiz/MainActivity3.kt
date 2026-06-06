@@ -25,6 +25,7 @@ class MainActivity3 : AppCompatActivity() {
     private var wrongCount = 0
     private var category = ""
     private var userName = ""
+    private var questionCount = 5
     private lateinit var firebaseAnalytics: FirebaseAnalytics
 
     private val userAnsList = ArrayList<String>()
@@ -52,12 +53,14 @@ class MainActivity3 : AppCompatActivity() {
 
         category = intent.getStringExtra("CATEGORY") ?: "General Knowledge"
         userName = intent.getStringExtra("USER_NAME") ?: "User"
+        questionCount = intent.getIntExtra("QUESTION_COUNT", 5)
 
-        FirebaseCrashlytics.getInstance().log("Quiz started for category: $category")
+        FirebaseCrashlytics.getInstance().log("Quiz started for category: $category with $questionCount questions")
 
         firebaseAnalytics = Firebase.analytics
         val bundle = Bundle()
         bundle.putString("category", category)
+        bundle.putInt("question_count", questionCount)
         firebaseAnalytics.logEvent("quiz_started", bundle)
 
         tvCategory = findViewById(R.id.tvCategoryName)
@@ -71,7 +74,7 @@ class MainActivity3 : AppCompatActivity() {
         btnNext = findViewById(R.id.btnNext)
 
         tvCategory.text = category
-        questionList = QuestionBank.getQuestions(category)
+        questionList = QuestionBank.getQuestions(category, questionCount)
 
         showQuestion()
 
@@ -96,7 +99,7 @@ class MainActivity3 : AppCompatActivity() {
                     showQuestion()
                 } else {
                     mediaPlayer.start()
-                        finishQuiz()
+                    finishQuiz()
                 }
             }
         }
@@ -163,6 +166,7 @@ class MainActivity3 : AppCompatActivity() {
         val bundle = Bundle()
         bundle.putInt("score", score)
         bundle.putString("category", category)
+        bundle.putInt("question_count", questionCount)
         firebaseAnalytics.logEvent("quiz_completed", bundle)
 
         val intent = Intent(this, MainActivity4::class.java)

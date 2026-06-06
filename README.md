@@ -14,18 +14,22 @@ LuminaQuiz is a modern Android quiz application developed using **Kotlin** and *
 
 ### 📚 Multiple Quiz Categories
 
-Choose from four knowledge domains:
+Choose from eight knowledge domains:
 
 * 🌍 General Knowledge
 * 🔬 Science
 * ⚽ Sports
 * 💻 Technology
+* 📜 History (New!)
+* 📐 Mathematics (New!)
+* 🎮 Anime & Gaming (New!)
+* 🎬 Movies & Entertainment (New!)
 
 ### 🧠 Smart Quiz Engine
 
 * Randomized question selection
-* 50+ questions per category
-* 5 questions selected per session
+* 200+ total questions across all categories
+* Customizable quiz length (5, 10, or 20 questions)
 * Different experience on every attempt
 * Category-based filtering
 
@@ -147,10 +151,6 @@ Firebase Analytics is implemented to track user interactions and key events thro
 
 ![Quiz History](screenshots/Screenshot_20260604_155408_LuminaQuiz.jpg)
 
-### 📜 About App
-
-![About App](screenshots/Screenshot_20260604_155425_LuminaQuiz.jpg)
-
 ---
 
 ## 📱 Screens & Functionality
@@ -173,6 +173,7 @@ Firebase Analytics is implemented to track user interactions and key events thro
 ### 📚 MainActivity2 (Category Selection)
 
 * Select quiz category
+* Select number of questions (5, 10, or 20)
 * Modern card-based category interface
 * Category-specific quiz generation
 
@@ -182,7 +183,7 @@ Firebase Analytics is implemented to track user interactions and key events thro
 * Multiple-choice answers
 * Progress tracking
 * Score calculation logic
-* Randomized quiz sessions
+* Randomized quiz sessions based on selected length
 
 ### 🏆 MainActivity4 (Result Summary)
 
@@ -246,9 +247,9 @@ LuminaQuiz follows an Activity-based Android architecture with dedicated classes
 
 Responsible for:
 
-* Storing all quiz questions
-* Category filtering
-* Question randomization
+* Storing all quiz questions (200+ repository)
+* Category filtering (including 4 new categories)
+* Question randomization and custom count handling
 * Supplying quiz data
 
 #### 📄 Question.kt
@@ -290,7 +291,7 @@ Used for storing:
 Extensive usage of:
 
 * MaterialCardView
-* MaterialButton
+* MaterialButton & ToggleGroup
 * TextInputLayout
 * Edge-to-Edge layouts
 
@@ -303,7 +304,7 @@ com.allenhouse.luminaquiz
 │
 ├── 🚀 SplashActivity      -> Video splash experience
 ├── 🏠 MainActivity        -> Home screen
-├── 📚 MainActivity2       -> Category selection
+├── 📚 MainActivity2       -> Category selection & count
 ├── ❓ MainActivity3       -> Quiz engine
 ├── 🏆 MainActivity4       -> Result summary
 ├── 🔍 MainActivity5       -> Question review
@@ -350,7 +351,7 @@ com.allenhouse.luminaquiz
 1. Clone the repository
 
 ```bash
-git clone <repository-url>
+git clone <https://github.com/dhuriyadeviprasad1-hub/LuminaQuiz>
 ```
 
 2. Open the project in Android Studio
@@ -422,6 +423,7 @@ Potential future enhancements:
 * Difficulty levels
 * Achievement badges
 * Additional quiz categories
+* Cloud synchronization
 * Multiplayer quiz mode
 
 ---
@@ -438,8 +440,8 @@ Developed as part of the **BCA Summer Training Project** at **AllenHouse Busines
 
 ### Connect With Me
 
-* GitHub
-* LinkedIn
+* GitHub <https://github.com/dhuriyadeviprasad1-hub>
+* LinkedIn <https://www.linkedin.com/in/devi-prasad-dhuriya-12aa273b1/>
 
 ---
 

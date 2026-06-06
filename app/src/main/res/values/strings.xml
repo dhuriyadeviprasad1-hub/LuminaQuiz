@@ -12,6 +12,14 @@
     <string name="cat_science">Science</string>
     <string name="cat_sports">Sports</string>
     <string name="cat_tech">Technology</string>
+    <string name="cat_history">History</string>
+    <string name="cat_maths">Mathematics</string>
+    <string name="cat_anime_gaming">Anime &amp; Gaming</string>
+    <string name="cat_movies">Movies &amp; Ent.</string>
+    <string name="label_select_count">Select Number of Questions:</string>
+    <string name="count_5">5 Qs</string>
+    <string name="count_10">10 Qs</string>
+    <string name="count_20">20 Qs</string>
     <string name="subtitle_select_category">Choose a topic to test your knowledge</string>
     <string name="btn_back_home">Back to Home</string>
     <string name="title_quiz_completed">Quiz Completed!</string>
